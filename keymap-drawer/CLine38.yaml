@@ -20,7 +20,7 @@ layers:
   - J
   - K
   - L
-  - {t: '[', h: AC NEXT KEYBOARD LAYOUT SELECT}
+  - ;
   - {t: Z, h: LEFT SHIFT}
   - X
   - C
@@ -35,7 +35,7 @@ layers:
   - LALT
   - LEFT GUI
   - {t: SPACE, h: Number}
-  - {t: Ctl+SPACE, h: '5'}
+  - {t: CLCK, h: SHORT}
   - {t: RET, h: Arrow}
   - BSPC
   - {t: TAB, h: BLE}
@@ -195,7 +195,7 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  '5':
+  SHORT:
   - Alt+Ctl+E
   - Alt+Ctl+R
   - Alt+Ctl+T
