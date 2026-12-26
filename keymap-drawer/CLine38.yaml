@@ -20,7 +20,7 @@ layers:
   - J
   - K
   - L
-  - {t: '[', h: GLOBE}
+  - {t: '[', h: AC NEXT KEYBOARD LAYOUT SELECT}
   - {t: Z, h: LEFT SHIFT}
   - X
   - C
@@ -35,7 +35,7 @@ layers:
   - LALT
   - LEFT GUI
   - {t: SPACE, h: Number}
-  - {t: CAPSLOCK, h: '5'}
+  - {t: Ctl+SPACE, h: '5'}
   - {t: RET, h: Arrow}
   - BSPC
   - {t: TAB, h: BLE}
