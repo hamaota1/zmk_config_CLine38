@@ -82,9 +82,9 @@
         default_layer {
             bindings = <
 &kp Q             &kp W             &kp E     &kp R         &kp T                                        &kp Y     &kp U  &lt 3 I    &kp O      &kp P
-&kp A             &kp S             &kp D     &kp F         &kp G                                        &kp H     &kp J  &kp K      &kp L      &mt C_AC_NEXT_KEYBOARD_LAYOUT_SELECT LEFT_BRACKET
+&kp A             &kp S             &kp D     &kp F         &kp G                                        &kp H     &kp J  &kp K      &kp L      &kp SEMICOLON
 &mt LEFT_SHIFT Z  &kp X             &kp C     &kp V         &kp B                                        &kp N     &kp M  &kp COMMA  &kp DOT    &mt LEFT_SHIFT SLASH
-                  &kp LEFT_CONTROL  &kp LALT  &kp LEFT_GUI  &lt 1 SPACE  &lt 5 LC(SPACE)    &lt 4 RET  &kp BSPC                    &lt 6 TAB
+                  &kp LEFT_CONTROL  &kp LALT  &kp LEFT_GUI  &lt 1 SPACE  &lt (5) LC(SPACE)    &lt 4 RET  &kp BSPC                    &lt 6 TAB
             >;
         };
 
@@ -128,7 +128,7 @@
             label = "Arrow";
         };
 
-        layer_5 {
+        SHORT {
             bindings = <
 &kp LA(LC(E))         &kp LA(LC(R))         &kp LA(LC(T))   &kp LA(LC(U))               &kp LA(LC(I))                            &kp PLUS   &kp N7        &kp N8  &kp N9        &kp ASTERISK
 &kp LA(LC(D))         &kp LA(LC(F))         &kp LA(LC(G))   &kp LA(LC(J))               &kp LA(LC(K))                            &kp MINUS  &kp NUMBER_4  &kp N5  &kp NUMBER_6  &kp FSLH
